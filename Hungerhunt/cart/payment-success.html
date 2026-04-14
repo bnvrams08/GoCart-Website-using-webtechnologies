@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment Success</title>
+</head>
+<body style="display:flex;justify-content:center;
+align-items:center;height:100vh;font-family:Arial">
+
+<div>
+<h1>✅ Payment Successful</h1>
+<button onclick="goHome()">Back Home</button>
+</div>
+
+<script>
+localStorage.removeItem("cart");
+function goHome(){
+window.location.href="../Home/home.html";
+}
+</script>
+
+</body>
+</html>

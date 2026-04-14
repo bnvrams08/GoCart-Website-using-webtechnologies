@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Go Cart</title>
+  <link rel="stylesheet" href="./home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div id="logo">
+    <h1><span class="logo-g">G</span>oCart</h1>
+  </div>
+
+  <input type="checkbox" id="hamburger">
+  <label for="hamburger" id="groups">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <div id="navigation_option">
+    <div><a href="#">Home</a></div>
+    <div><a href="#">About</a></div>
+    <div><a href="../Registration/login.html">Register/Login</a></div>
+  </div>
+
+  <div id="search_box">
+    <input type="text" id="search_input" placeholder="Search">
+    <div id="search_logo">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </div>
+
+  <div id="cart">
+    <a href="../cart/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+  </div>
+</nav>
+
+<!-- PRODUCTS -->
+<div id="productContainer"></div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div id="modalData"></div>
+  </div>
+</div>
+
+<script src="./home.js"></script>
+</body>
+</html>

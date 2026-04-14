@@ -1,0 +1,18 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#f5f5f5;}
+
+.product-container{
+max-width:1100px;margin:40px auto;background:#fff;
+display:flex;gap:40px;padding:30px;border-radius:8px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-image img{width:260px;}
+
+button{
+padding:10px 18px;border:none;cursor:pointer;
+font-size:15px;border-radius:4px;margin-right:10px;
+}
+
+.add-cart{background:#ff6f00;color:#fff;}
+.back-home{background:#d32f2f;color:#fff;}
